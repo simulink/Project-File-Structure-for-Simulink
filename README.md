@@ -131,7 +131,6 @@ createNewModel("ControlSystem")
 
 - **Consistency**: All models follow the same organizational structure
 - **Automation**: Reduces manual setup time and potential errors
-- **Integration**: Automatically integrates with Simulink Project
 - **Best Practices**: Enforces separation of concerns (data, docs, tests, requirements)
 - **Scalability**: Makes it easy to manage multiple models in large projects
 - **Project Path Management**: Automatically adds all folders to the project path for easy access
